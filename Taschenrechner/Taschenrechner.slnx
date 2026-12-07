@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../legacy/TaschenrechnerV1/TaschenrechnerV1.csproj" Id="79f455fe-6132-4b73-9880-9ba3ba43def8" />
+  <Project Path="../src/TaschenrechnerBibliothek/TaschenrechnerBibliothek.csproj" />
+  <Project Path="../src/TaschenrechnerV2/TaschenrechnerV2.csproj" Id="e6059193-c884-414c-b997-a11342f8d508" />
+  <Project Path="../src/TaschenrechnerV3GUI/TaschenrechnerV3GUI.csproj" />
+</Solution>
