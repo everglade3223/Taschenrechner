@@ -185,4 +185,3 @@ dotnet build Taschenrechner.slnx
 ```
 
 Generierte Build- und Laufzeitdateien wie `.vs`, `bin`, `obj`, Historien und Selbstdiagnose-Ausgaben werden nicht versioniert.
-```
